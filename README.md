@@ -1,1 +1,1 @@
-feat: add authentication middleware\nrefactor: simplify state management\n
+feat: add authentication middleware\nrefactor: simplify state management\nfix: typo in documentation\n
